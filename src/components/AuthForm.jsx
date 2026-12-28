@@ -83,7 +83,7 @@ export default function AuthForm() {
             className={`auth-tab ${!isSignUp ? 'active' : ''}`}
             onClick={() => switchMode('login')}
           >
-            Log In
+            Log in
           </button>
           <button
             type="button"
@@ -92,7 +92,7 @@ export default function AuthForm() {
             className={`auth-tab ${isSignUp ? 'active' : ''}`}
             onClick={() => switchMode('signup')}
           >
-            Sign Up
+            Sign up
           </button>
         </div>
 
@@ -131,7 +131,7 @@ export default function AuthForm() {
           </label>
 
           <button type="submit" className="btn btn-primary btn-full" disabled={loading}>
-            <span>{loading ? 'Please wait...' : isSignUp ? 'Create Account' : 'Log In'}</span>
+            <span>{loading ? 'Please wait...' : isSignUp ? 'Create account' : 'Log in'}</span>
             {!loading && <ArrowRight size={16} />}
           </button>
         </form>

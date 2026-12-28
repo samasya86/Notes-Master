@@ -225,7 +225,7 @@ export default function NotesWorkspace({ user }) {
             onClick={startCreate}
           >
             <Plus size={16} />
-            <span>New Note</span>
+            <span>New note</span>
           </button>
           <button
             type="button"
@@ -234,7 +234,7 @@ export default function NotesWorkspace({ user }) {
             title="Log out"
           >
             <LogOut size={16} />
-            <span className="hide-sm">Log Out</span>
+            <span className="hide-sm">Log out</span>
           </button>
         </div>
       </header>
@@ -291,7 +291,7 @@ export default function NotesWorkspace({ user }) {
             <form onSubmit={handleSave} className="note-editor">
               <div className="editor-header">
                 <span className="editor-mode-label">
-                  {mode === 'create' ? 'New Note' : 'Editing Note'}
+                  {mode === 'create' ? 'New note' : 'Editing note'}
                 </span>
                 <div className="editor-actions">
                   <button
@@ -313,8 +313,8 @@ export default function NotesWorkspace({ user }) {
                       {saving
                         ? 'Saving...'
                         : mode === 'create'
-                        ? 'Save Note'
-                        : 'Save Changes'}
+                        ? 'Save note'
+                        : 'Save changes'}
                     </span>
                   </button>
                 </div>
