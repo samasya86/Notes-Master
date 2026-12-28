@@ -12,7 +12,6 @@ const tools = [
 
 const generationConfig = {
   max_output_tokens: 65536,
-  thinkingLevel: 'high',
 };
 
 function extractInteractionText(interaction) {
@@ -56,9 +55,8 @@ export async function generateTodoListFromTitle(title) {
   ].join('\n');
 
   const interaction = await ai.interactions.create({
-    model: 'models/gemini-4-hydrogen',
+    model: 'models/gemini-3.5-flash-lite',
     input: prompt,
-    tools,
     generation_config: generationConfig,
   });
 
